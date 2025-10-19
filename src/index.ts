@@ -8,7 +8,7 @@ const sveltePreserveHotReloadState: () => PreprocessorGroup = () => {
       if (filename == null || !filename.endsWith(".svelte")) {
         return;
       }
-      const states = [...content.matchAll(/(\\w+) = \\$state/g)];
+      const states = [...content.matchAll(/(\w+) = \$state/g)];
       const hmrFixBlocks = states.map(
         (match) => `
             if (import.meta.hot) {
@@ -35,4 +35,4 @@ const sveltePreserveHotReloadState: () => PreprocessorGroup = () => {
   };
 };
 
-export {sveltePreserveHotReloadState};
+export { sveltePreserveHotReloadState };
