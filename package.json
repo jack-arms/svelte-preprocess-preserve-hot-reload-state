@@ -1,6 +1,6 @@
 {
   "name": "svelte-preprocess-preserve-hot-reload-state",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Svelte 5 preprocessor that preserves state (defined in $state runes) after hot reloads.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
